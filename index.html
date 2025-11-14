@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<h<!DOCTYPE html>
+<html lang="en">
+<head><center>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <title>Simple Average Finder</title>
+    <style> 
+        input {
+            margin: 5px;
+            padding: 8px;
+            width: 120px;
+            color: darkslateblue;
+        }
+
+        h2 {
+            font-display: Fantasy;
+           color: darkslateblue; 
+        }
+
+        body {
+            background-color: #F8F4EC
+        }
+
+        label {
+            color: #4A70A9
+        }
+
+       .calculator-box {
+            background: white;
+            max-width: 600px;
+            border-radius: 20px;
+            padding: 30px;
+            margin-top: 20px;
+           box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+           border: 2px solid #d3c8ff; /* light purple border */
+     }
+
+        input {
+    border: 2px solid #d3c8ff;
+    border-radius: 10px;
+    background: #faf7ff;
+   }
+
+       button {
+    background: #ffffff;
+    border: 2px solid #d3c8ff;
+    border-radius: 12px;
+    color: #c274c9;
+    padding: 10px 20px;
+    transition: 0.3s;
+   }
+
+button:hover {
+    background: #f4edff;
+   }
+    </style>
+
+</head>
+<body class="container mt-4">
+    <div class="calculator-box mx-auto p-4">
+    <h2>Student Grade Calculator</h2> <!--Main Head Title-->
+<div>
+<!--First and Last Name-->
+        <label for="First_name" class="label">First name:</label>
+        <input type="text" id="First_name" placeholder="Enter your first name">
+
+        <label for="Last_name" class="label">Last name:</label>
+        <input type="text" id="Last_name" placeholder="Enter your last name">
+</div><div>
+
+    <input type="number" id="Science" placeholder="Science">
+
+    <input type="number" id="Math" placeholder="Math">
+
+     <input type="number" id="PE" placeholder="PE">
+</div><div>
+    <input type="number" id="English" placeholder="English">
+
+     <input type="number" id="Filipino" placeholder="Filipino">
+
+     <input type="number" id="ICT" placeholder="ICT">
+</div>  <div>
+
+    <button py-click="general_weighted_average">Calculate GWA</button>
+</div>  
+    <div id="output1"></div>
+
+    <script type="py" src="main.py"></script>
+    </div>
+</body>
+</html>
